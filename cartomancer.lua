@@ -1,7 +1,8 @@
+-- Cartomancer mod start :D
 require 'cartomancer.init'
 
 Cartomancer.path = assert(
-    Cartomancer.find_self('cartomancer.lua'),
+    Cartomancer.find_self('cartomancer.lua', "-- Cartomancer mod start :D"),
     "Failed to find mod folder. Make sure that `Cartomancer` folder has `cartomancer.lua` file!"
 )
 

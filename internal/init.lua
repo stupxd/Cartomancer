@@ -12,7 +12,7 @@ Cartomancer.use_smods = function ()
 end
 
 
-Cartomancer.find_self = function (target_filename)
+Cartomancer.find_self = function (target_filename, target_filestart)
     local mods_path = lovely.mod_dir
 
 	local mod_folders = Cartomancer.nfs.getDirectoryItems(mods_path)
@@ -22,7 +22,11 @@ Cartomancer.find_self = function (target_filename)
 
         for _, filename in pairs(files) do
             if filename == target_filename then
-                return path
+                local file_text = Cartomancer.nfs.read(path.."/"..filename)
+                local length = target_filestart and target_filestart:len() or 0
+                if length == 0 or file_text:sub(1, length) == target_filestart then
+                    return path
+                end
             end
         end
     end

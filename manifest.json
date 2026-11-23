@@ -1,7 +1,7 @@
 {
   "name": "Cartomancer", 
   "description": "Quality of life features and optimizations",
-  "version_number": "4.17.8",
+  "version_number": "4.17.9",
   "website_url": "https://github.com/stupxd/Cartomancer",
   "dependencies": [
     "Thunderstore-lovely-0.9.0"
