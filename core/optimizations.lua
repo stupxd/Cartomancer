@@ -3,8 +3,9 @@
 -- ============================
 local cardarea_draw = CardArea.draw
 function CardArea:draw()
-    if Cartomancer.SETTINGS.hide_consumables and self == G.consumeables then
-        return
+    if self == G.consumeables then
+        Cartomancer.draw_consumable_controls(self)
+        if Cartomancer.SETTINGS.hide_consumables then return end
     elseif Cartomancer.SETTINGS.hide_deck and self == G.deck then
         return
     end

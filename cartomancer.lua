@@ -17,6 +17,7 @@ Cartomancer.load_mod_file('core/optimizations.lua', 'cartomancer.optimizations')
 Cartomancer.load_mod_file('core/qol.lua', 'cartomancer.qol')
 Cartomancer.load_mod_file('core/peek-shop.lua', 'cartomancer.peek-shop')
 Cartomancer.load_mod_file('core/jokers.lua', 'cartomancer.jokers')
+Cartomancer.load_mod_file('core/consumables.lua', 'cartomancer.consumables')
 Cartomancer.load_mod_file('core/hand.lua', 'cartomancer.hand')
 Cartomancer.load_mod_file('core/blinds-info.lua', 'cartomancer.blinds-info')
 

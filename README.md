@@ -42,11 +42,13 @@ Useful features for endless/heavily modded runs, but recent additions have been 
 
 ![zoom-jokers-difference](https://raw.githubusercontent.com/stupxd/Cartomancer/refs/heads/main/git-assets/blinds-info.jpg)
 
-### 6. Improved jokers management
+### 6. Joker and consumable management
 
 - Option to hide all jokers (improves performance at 100+ jokers).
 
 - Zoom into the jokers area for easier jokers management and navigation.
+
+- With four or more consumables, click **Zoom** above the consumable row. Drag the slider or scroll over the cards to browse. Click **Zoom** again to collapse the row.
 
 ![zoom-jokers-difference](https://raw.githubusercontent.com/stupxd/Cartomancer/refs/heads/main/git-assets/zoom-jokers.jpg)
 
